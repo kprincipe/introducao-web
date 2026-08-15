@@ -5,10 +5,14 @@
         <meta charset="UTF-8"> <!-- Também chamado de Unicode -->
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>IFAM - Página Principal</title>
+        <link rel="stylesheet" href="css/estilos.css">
     </head>
 
     <body>
-        <h1>IFAM</h1>
+        <h1 id="ifam">IFAM</h1>
+        <a href="#cursos">Cursos</a> |
+        <a href="#pesquisa">Pesquisa</a> |
+        <a href="#biblioteca">Biblioteca</a>
         <figure>
             <a href="https://www.ifam.edu.br" target="_blank">
                 <img src="imagens/logo_ifam.png" alt="Logo do IFAM" width="300">
@@ -16,9 +20,28 @@
             <figcaption>Instituto Federal do Amazonas (IFAM)</figcaption>
         </figure>
         <!-- Incluir depois uma imagem do IFAM -->
-        <h2>CURSOS</h2>
-            <p>O IFAM possui diversos cursos em todos seus campi espalhados pelo estado do Amazonas.</p>
+        <h2 id="cursos">CURSOS</h2>
+            <p class="primeiro-paragrafo">O <span class="ifam">IFAM</span> possui diversos cursos em todos seus campi espalhados pelo estado do Amazonas.</p>
+            <p class="segundo-paragrafo">Também oferece programas de capacitação e treinamento profissional.</p>
             <a href="cursos.html">Mais informações sobre os cursos</a>
+
+            <ul>
+                <li>Tecnologia em Análise e Desenvolvimento de Sistemas</li>
+                    <ul>
+                        <li>Modalidade: Graduação</li>
+                        <li>Duração: 3 anos</li>
+                    </ul>
+                <li>Ciência da Computação</li>
+                    <ul>
+                        <li>Modalidade: Graduação</li>
+                        <li>Duração: 5 anos</li>
+                    </ul>
+                <li>Licenciatura em Química</li>
+                    <ul>
+                        <li>Modalidade: Graduação</li>
+                        <li>Duração: 4 anos</li>
+                    </ul>
+            </ul>
 
             <table border="1px">
                 <caption>Tabela 1: Alguns cursos oferecidos pelo IFAM</caption>
@@ -57,32 +80,28 @@
                     </tr>
                 </tbody>
             </table>
-        <h2>PESQUISA</h2>
-            <p>O IFAM promove a pesquisa e desenvolvimento tecnológico a partir de seus programas de extensão.</p>
+        <h2 id="pesquisa">PESQUISA</h2>
+            <p class="primeiro-paragrado">O IFAM promove a pesquisa e desenvolvimento tecnológico a partir de seus programas de extensão.</p>
             <a href="pesquisa.html">Mais informações sobre pesquisa</a>
-            <table border="1px">
-                <caption>Tabela 2: Linhas de Pesquisa</caption>
-                <thead>
-                    <th>Área</th>
-                    <th>Linha</th>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td>Computação</td>
-                        <td>Engenharia de Software</td>
-                    </tr>
-                    <tr>
-                        <td>Computação</td>
-                        <td>Ciência de Dados</td>
-                    </tr>
-                    <tr>
-                        <td>Matemática</td>
-                        <td>Cálculo Integrado</td>
-                    </tr>
-                </tbody>
-            </table>
-        <h2>BIBLIOTECA</h2>
-            <p>A biblioteca do ifam possui um extenso acervo de bibliografias relacionadas às disciplinas lecionadas em seus cursos.</p>
+
+            <ol>
+                <li>Laboratório de Informática</li>
+                <li>Laboratório de Robótica</li>
+                <li>Laboratório de Biotecnologia</li>
+                <li>Laboratório de Engenharia de Software</li>
+                <li>Laboratório de Inteligência Artificial</li>
+            </ol>
+        <h2 id="biblioteca">BIBLIOTECA</h2>
+            <p class="primeiro-paragrafo">A biblioteca do ifam possui um extenso acervo de bibliografias relacionadas às disciplinas lecionadas em seus cursos.</p>
             <a href="biblioteca.html">Mais informações sobre a biblioteca</a>
+
+            <dl>
+                <dt>Acervo</dt>
+                <dd>Lista de livros e materias disponíveis na biblioteca.</dd>
+                <dt>Serviços</dt>
+                <dd>Lista de serviços oferecidos pela biblioteca</dd>
+                <dt>Periódicos</dt>
+                <dd>Lista de periódicos disponíveis na biblioteca</dd>
+            </dl>
     </body>
 </html>

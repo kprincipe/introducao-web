@@ -1,0 +1,58 @@
+body {
+    background-color: lightblue;
+    font-family: "Comic Sans MS", sans-serif;
+    font-size: 14px;
+}
+
+/* Seletor de parágrafo*/
+p {
+    color: green;
+    background-color: lightgray;
+}
+
+h1 {
+    color: blue;
+    background-color: lightpink;
+    font-size: 24px;
+    font-weight: bold;
+    border: 2px solid black;
+    padding: 10px 20px 5px 20px;
+    /*padding-top: 10px;
+    padding-bottom: 5px;
+    padding-left: 40px;*/
+    text-align: left;
+
+}
+
+.ifam {
+    font-weight: 600;
+}
+
+/* Seletor de classe (class) */
+.primeiro-paragrafo {
+    color: black;
+    background-color: lightgreen;
+}
+
+.segundo-paragrafo {
+    color: black;
+    background-color: lightpink;
+}
+
+table {
+    text-align: center;
+    border: 2px dashed;
+    border-collapse: collapse;
+}
+
+th {
+    background-color: green;
+    color: lightpink;
+    margin: none;
+}
+
+td {
+    background-color: lightgreen;
+    padding: 4px 16px 4px 16px;
+    border: 1px solid black;
+}
