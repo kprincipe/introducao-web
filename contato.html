@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8"> <!-- Também chamado de Unicode -->
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>IFAM - Contato</title>
+    </head>
+
+    <body>
+        <h1>Contato</h1>
+            <p>Entre em contato conosco para saber mais detalhes sobre nossos cursos.</p>
+                
+            <!-- http://meuservidor.com.br/academico/processar -->
+
+            <form>
+                <div>
+                    <label for="id-nome">Nome:</label>
+                    <input type="text" id="id-nome" name="campo-nome" placeholder="Digite o seu nome"/>
+                </div>
+                <div>
+                    <label for="id-email">Email:</label>
+                    <input type="email" id="id-email" name="campo-email" placeholder="Digite o seu email"/>
+                </div>
+                <div>
+                    <label for="id-telefone">Telefone:</label>
+                    <input type="phone" id="id-telefone" name="campo-telefone" placeholder="Digite o seu telefone"/>
+                </div>
+                <div>
+                    <label for="id-nascimento">Nascimento:</label>
+                    <input type="date" id="id-nascimento" name="campo-nascimento" placeholder="Digite a sua data de nascimento"/>
+                </div>
+                <div>
+                    <input type="radio" id="id-masculino" name="campo-sexo" value="masculino" />
+                    <label for="id-masculino">Masculino</label>
+
+                    <input type="radio" id="id-feminino" name="campo-sexo" value="feminino" />
+                    <label for="id-feminino">Feminino</label>
+               </div>
+                <div>
+                    <label for="id-curso">Curso:</label>
+                    <select id="id-curso" name="campo-curso">
+                        <option value="" disabled selected>Selecione um curso</option>
+                        <option value="tads">Tecnologia em Análise e Desenvolvimento de Sistemas</option>
+                        <option value="tpp">Tecnologia em Produção Publicitária</option>
+                        <option value="tpa">Tecnologia em Produção de Alimentos</option>
+                    </select>
+                </div>
+                <div>
+                    <label for="id-curso">Linha de pesquisa:</label>
+                    <select id="id-curso" name="campo-curso">
+                        <option value="comp">Computação e Tecnologia</option>
+                        <option value="cdt">Ciências da Terra</option>
+                        <option value="mat">Matemáticas e suas Tecnologias</option>
+                    </select>
+                </div>
+                <div>
+                    <input type="radio" id="id-matutino" name="campo-turno" value="matutino" />
+                    <label for="id-matutino">Matutino</label>
+
+                    <input type="radio" id="id-noturno" name="campo-turno" value="noturno" />
+                    <label for="id-noturno">Noturno</label>
+
+                    <input type="radio" id="id-vespertino" name="campo-turno" value="vespertino" />
+                    <label for="id-vespertino">Vespertino</label>
+               </div>
+                
+               <span id="label-interesses">Interesses:</span>
+                <input type="checkbox" id="id-web" name="campo-interesses" value="Desenvolvimento Web">
+                <label for="id-web">Desenvolvimento Web</label>
+                <input type="checkbox" id="id-ti" name="campo-interesses" value="Infraestrutura de TI">
+                <label for="id-ti">Infraestrutura de TI</label>
+
+               <div>
+                   <label for="id-observacao">Observacao:</label>
+                   <textarea id="id-observacao" name="campo-observacao" placeholder="Alguma observacao"></textarea>
+               </div>
+                
+               <div>
+                   <label for="id-observacao">Novo password:</label>
+                   <input type="password" id="id-password" name="campo-senha" placeholder="Digite um senha"></textarea>
+               </div>
+               <br/>
+               <button type="submit" name="botao-enviar" value="enviar">Enviar</button>
+               <button type="reset" name="botao-reset" value="reset">Recomeçar</button>
+            </form>
+
+            <a href="index.html">Voltar</a>
+    </body>
+</html>

@@ -39,6 +39,10 @@ h1 {
     background-color: lightpink;
 }
 
+/*#ifam {
+    color: red;
+}*/
+
 table {
     text-align: center;
     border: 2px dashed;
